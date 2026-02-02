@@ -7,6 +7,6 @@
 | `LICENSE` | Describes the legal terms under which the backend code can be used and distributed. |
 | `README.md` | Provides an overview of the backend service and basic setup or usage instructions. |
 | `requirements.txt` | Lists Python dependencies required to run the backend application. |
-| `Validator-Inventory.JSON` | Defines validation rules for inventory-related data used by the backend API. |
-| `Validator-Orders.JSON` | Defines validation rules for order-related data used by the backend API. |
-| `Validator-User.JSON` | Defines validation rules for user-related data used by the backend API. |
+| `Validator-Inventory.json` | Defines validation rules for inventory-related data used by the backend API. |
+| `Validator-Orders.json` | Defines validation rules for order-related data used by the backend API. |
+| `Validator-User.json` | Defines validation rules for user-related data used by the backend API. |
